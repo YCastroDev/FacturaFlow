@@ -20,7 +20,7 @@
     <properties>
         <java.version>25</java.version>
         <!-- Release train de Spring Cloud: la 2025.1.x (Oakwood) soporta Boot 4.1 desde la 2025.1.2 (ADR 0017) -->
-        <spring-cloud.version>2025.1.4</spring-cloud.version>
+        <spring-cloud.version>2026.0.1</spring-cloud.version>
         <!-- No la gestiona Spring Boot; 1.4.1+ soporta Java 25 -->
         <archunit.version>1.5.1</archunit.version>
         <!-- No la gestiona Spring Boot; el "standalone" trae Jetty y Jackson sombreados (sin choques) -->
